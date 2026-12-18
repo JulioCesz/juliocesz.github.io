@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Julio Cesar</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .main-content { justify-content: flex-start; max-width: 1000px; }
+        .voltar { color: #c084fc; text-decoration: none; font-size: 0.95rem; margin-bottom: 30px; display: inline-block; }
+        .voltar:hover { color: #ffffff; }
+        .projeto {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+            gap: 0;
+            background-color: rgba(59, 35, 99, 0.4);
+            border-radius: 12px;
+            border-left: 4px solid #a855f7;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+        .projeto-capa { position: relative; background: #0d0618; min-height: 260px; }
+        .projeto-capa img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .selo-beta {
+            position: absolute; top: 14px; right: 14px;
+            background: #8c1f19; color: #ffece0; font-weight: bold; letter-spacing: 2px;
+            padding: 6px 14px; border-radius: 6px; font-size: 0.85rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+        .projeto-info { padding: 28px 30px; line-height: 1.6; }
+        .projeto-info h3 { color: #ffffff; font-size: 1.7rem; margin-bottom: 4px; }
+        .projeto-info .genero { color: #c084fc; margin-bottom: 16px; font-size: 0.95rem; }
+        .projeto-info p { margin-bottom: 14px; }
+        .aviso { font-size: 0.9rem; color: #d8b4fe; opacity: 0.85; }
+        .botao-jogar {
+            display: inline-block; margin-top: 8px;
+            background: linear-gradient(135deg, #7e22ce, #6b21a8); color: #ffffff;
+            padding: 12px 26px; border-radius: 24px; text-decoration: none; font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); transition: transform 0.2s;
+        }
+        .botao-jogar:hover { transform: translateY(-2px); }
+        .controles { font-size: 0.88rem; color: #d8b4fe; margin-top: 16px; }
+        .controles kbd {
+            background: #2d1b4e; border: 1px solid #6b21a8; border-radius: 4px; padding: 1px 6px; font-family: inherit; color: #f3e8ff;
+        }
+        @media (max-width: 900px) { .projeto { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h3>Navegação</h3>
+
+        <details open>
+            <summary>Links</summary>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="portfolio.html">Portfólio</a></li>
+                <li><a href="planning.html">Planning PokerMON</a></li>
+            </ul>
+        </details>
+    </aside>
+
+    <main class="main-content">
+        <a class="voltar" href="index.html">← voltar ao início</a>
+        <header>
+            <h1>Portfólio</h1>
+            <h2>Projetos pessoais</h2>
+        </header>
+
+        <article class="projeto">
+            <div class="projeto-capa">
+                <img src="jogos/silencie-os-imortais/capa.jpg" alt="Tela inicial de Silencie os Imortais">
+                <span class="selo-beta">BETA</span>
+            </div>
+            <div class="projeto-info">
+                <h3>Silencie os Imortais</h3>
+                <div class="genero">Plataforma 2.5D · ação · cartas de tarô</div>
+                <p>Um herói sobe a Torre do Eterno, onde o tempo é o maior inimigo. Escolha entre Guerreiro e Mago, monte a mão com cartas de tarô e enfrente os guardiões do relógio.</p>
+                <div class="skills-container">
+                    <span class="skill-tag">Unity 6</span>
+                    <span class="skill-tag">C#</span>
+                    <span class="skill-tag">URP</span>
+                    <span class="skill-tag">Blender</span>
+                    <span class="skill-tag">Mixamo</span>
+                </div>
+                <p class="aviso" style="margin-top: 16px;">Versão beta: o jogo está em desenvolvimento e as classes ainda estão em fase de criação.</p>
+                <a class="botao-jogar" href="jogos/silencie-os-imortais/index.html">▶ Jogar no navegador</a>
+                <div class="controles">
+                    <kbd>←</kbd> <kbd>→</kbd> andar · <kbd>Espaço</kbd> pular · <kbd>A</kbd> atacar · <kbd>Shift</kbd> correr (2 toques: dash) · <kbd>Q</kbd> <kbd>W</kbd> <kbd>E</kbd> <kbd>R</kbd> cartas
+                    <br>Melhor no computador, com teclado ou controle.
+                </div>
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>
