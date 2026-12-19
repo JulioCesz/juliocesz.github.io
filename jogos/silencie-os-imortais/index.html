@@ -62,11 +62,13 @@
         }
         window.addEventListener("resize", ajustar); ajustar();
 
+        // muda a cada publicação: o navegador não mistura arquivos da versão antiga com os da nova
+        var V = "?v=20261219";
         var config = {
             arguments: [],
-            dataUrl: "Build/WebGL.data.unityweb",
-            frameworkUrl: "Build/WebGL.framework.js.unityweb",
-            codeUrl: "Build/WebGL.wasm.unityweb",
+            dataUrl: "Build/WebGL.data.unityweb" + V,
+            frameworkUrl: "Build/WebGL.framework.js.unityweb" + V,
+            codeUrl: "Build/WebGL.wasm.unityweb" + V,
             streamingAssetsUrl: "StreamingAssets",
             companyName: "Julio Cesar",
             productName: "Silencie os Imortais",
@@ -82,7 +84,7 @@
         }
 
         var script = document.createElement("script");
-        script.src = "Build/WebGL.loader.js";
+        script.src = "Build/WebGL.loader.js" + V;
         script.onload = function () {
             createUnityInstance(canvas, config, function (p) {
                 document.getElementById("progresso").style.width = (100 * p) + "%";
